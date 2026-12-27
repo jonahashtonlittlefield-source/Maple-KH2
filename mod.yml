@@ -1,6 +1,6 @@
-title: Starlight KH2
-originalAuthor: dallin1016
-description: Replaces Star Seeker with Starlight from Kingdom Hearts Union X.
+title: Maple
+originalAuthor: Maple/ Ashley
+description: Replaces Sora with Maple my OC
 assets:
 - name: obj/P_EX100.mdlx
   method: copy
@@ -119,6 +119,46 @@ assets:
   method: copy
   source:
   - name: remastered/obj/P_EX100_WI.mdlx/-0.dds
+- name: obj/P_EX100_WI_BTLF.mdlx
+  method: copy
+  source:
+  - name: obj/P_EX100_WI.mdlx
+- name: remastered/obj/P_EX100_WI_BTLF.mdlx/-0.dds
+  method: copy
+  source:
+  - name: remastered/obj/P_EX100_WI.mdlx/-0.dds
+- name: obj/P_EX100_WI_TRIF.mdlx
+  method: copy
+  source:
+  - name: obj/P_EX100_WI.mdlx
+- name: remastered/obj/P_EX100_WI_TRIF.mdlx/-0.dds
+  method: copy
+  source:
+  - name: remastered/obj/P_EX100_WI.mdlx/-0.dds
+- name: obj/P_EX100_WI_ULTF.mdlx
+  method: copy
+  source:
+  - name: obj/P_EX100_WI.mdlx
+- name: remastered/obj/P_EX100_WI_ULTF.mdlx/-0.dds
+  method: copy
+  source:
+  - name: remastered/obj/P_EX100_WI.mdlx/-0.dds
+- name: obj/P_EX100_WI_BTLF.mdlx
+  method: copy
+  source:
+  - name: obj/P_EX100_WI.mdlx
+- name: remastered/obj/P_EX100_WI_BTLF.mdlx/-0.dds
+  method: copy
+  source:
+  - name: remastered/obj/P_EX100_WI.mdlx/-0.dds
+- name: obj/P_EX100_WI_HTLF.mdlx
+  method: copy
+  source:
+  - name: obj/P_EX100_WI.mdlx
+- name: remastered/obj/P_EX100_WI_HTLF.mdlx/-0.dds
+  method: copy
+  source:
+  - name: remastered/obj/P_EX100_HTLF.mdlx/-0.dds
 - name: obj/P_EX100_NM.mdlx
   method: copy
   source:
